@@ -1,0 +1,50 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《眼目精要》（文政元年，大坂，千葉大學附屬圖書館亥鼻分館，國書 300054638） / Ganmoku seiyō — Eye Diseases and Ophthalmology in Edo Japan (Osaka, 1818, Chiba 58318)",
+  "url": "https://github.com/poplolioi11/chiba-300054638-ganmoku-seiyo/releases/tag/v0.1.0",
+  "version": "0.1.0",
+  "date-released": "2026-12-29",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of medicine in Japan",
+    "眼科史",
+    "History of ophthalmology",
+    "眼科",
+    "Ophthalmology",
+    "眼病",
+    "Eye diseases",
+    "眼睛",
+    "Eye",
+    "醫學術語",
+    "Medical terminology",
+    "藥學史",
+    "History of pharmacy",
+    "江戶時代",
+    "Edo period",
+    "日本出版史",
+    "History of publishing in Japan",
+    "日語史",
+    "History of Japanese",
+    "假名",
+    "Kana",
+    "訓讀",
+    "Kanbun kundoku",
+    "數位人文",
+    "Digital humanities",
+    "眼目精要",
+    "Ganmoku seiyō"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300054638-ganmoku-seiyo",
+  "license": "CC-BY-4.0"
+}
